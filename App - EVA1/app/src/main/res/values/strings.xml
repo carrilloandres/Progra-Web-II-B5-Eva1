@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Aquí guardé todos los textos de la interfaz para mantener el XML ordenado -->
+    <string name="app_name">Restaurant</string>
+    <string name="desc_logo_restaurant">Logo del Restaurante</string>
+    <string name="desc_pastel_choclo">Imagen de Pastel de Choclo</string>
+    <string name="desc_cazuela">Imagen de Cazuela</string>
+    <string name="nombre_pastel_choclo">Pastel de Choclo</string>
+    <string name="nombre_cazuela">Cazuela</string>
+    <string name="etiqueta_cantidad">Cant.</string>
+    <string name="hint_cantidad">0</string>
+    <string name="etiqueta_comida">Comida</string>
+    <string name="etiqueta_propina">Propina</string>
+    <string name="etiqueta_total">TOTAL</string>
+    <string name="monto_inicial">$0</string>
+</resources>

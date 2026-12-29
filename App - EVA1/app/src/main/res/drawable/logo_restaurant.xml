@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp"
+    android:height="90dp"
+    android:viewportWidth="220"
+    android:viewportHeight="90">
+
+    <!-- Aquí dibujé la campana del restaurante y los cubiertos a cada lado -->
+    <!-- Tenedor izquierdo -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M24,18 L27,18 L27,36 L30,36 L30,18 L33,18 L33,36 L36,36 L36,18 L39,18 L39,38 C39,43 35,46 33,47 L33,80 L30,80 L30,47 C28,46 24,43 24,38 Z" />
+
+    <!-- Cuchara derecha -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M188,18 C194,18 197,24 197,32 C197,39 194,45 190,46 L190,80 L186,80 L186,46 C182,45 179,39 179,32 C179,24 182,18 188,18 Z" />
+
+    <!-- Perilla superior de la campana -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M110,16 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+
+    <!-- Cúpula de la campana de servicio -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M56,64 C56,37 80,22 110,22 C140,22 164,37 164,64 Z" />
+
+    <!-- Reflejo blanco dentro de la cúpula -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,54 C74,40 86,32 98,30 C87,35 79,43 77,54 Z" />
+
+    <!-- Base de la bandeja -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M48,68 L172,68 L172,73 L48,73 Z" />
+</vector>

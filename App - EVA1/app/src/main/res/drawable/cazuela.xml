@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="100dp"
+    android:viewportWidth="140"
+    android:viewportHeight="100">
+
+    <!-- Fondo suave de mesa -->
+    <path
+        android:fillColor="#EDF2F7"
+        android:pathData="M8,8 L132,8 L132,92 L8,92 Z" />
+
+    <!-- Sombra del plato hondo -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M24,63 a46,18 0 1,0 92,0 a46,18 0 1,0 -92,0" />
+
+    <!-- Pocillo de greda para cazuela -->
+    <path
+        android:fillColor="#7C2D12"
+        android:pathData="M22,50 C22,74 44,86 70,86 C96,86 118,74 118,50 Z" />
+
+    <!-- Borde superior -->
+    <path
+        android:fillColor="#9A3412"
+        android:pathData="M20,48 a50,18 0 1,0 100,0 a50,18 0 1,0 -100,0" />
+
+    <!-- Caldo de la cazuela -->
+    <path
+        android:fillColor="#E09F3E"
+        android:pathData="M27,48 a43,14 0 1,0 86,0 a43,14 0 1,0 -86,0" />
+
+    <!-- Trozo de choclo amarillo -->
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M40,46 C40,40 54,40 54,46 C54,52 40,52 40,46 Z" />
+
+    <!-- Trozo de zapallo naranjo -->
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M78,43 L96,43 L94,54 L76,54 Z" />
+
+    <!-- Papa dorada y cilantro verde -->
+    <path
+        android:fillColor="#FDE047"
+        android:pathData="M56,51 a9,6 0 1,0 18,0 a9,6 0 1,0 -18,0" />
+    <path
+        android:fillColor="#15803D"
+        android:pathData="M62,40 C66,34 74,35 73,41 C70,43 65,43 62,40 Z" />
+</vector>

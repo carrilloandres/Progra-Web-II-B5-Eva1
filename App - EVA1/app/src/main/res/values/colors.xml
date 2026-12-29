@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="morado_barra">#5B34A2</color>
+    <color name="texto_principal">#1E293B</color>
+    <color name="texto_secundario">#475569</color>
+    <color name="fondo_blanco">#FFFFFF</color>
+</resources>

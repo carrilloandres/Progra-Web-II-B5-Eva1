@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema claro limpio similar al diseño de referencia -->
+    <style name="Theme.Restaurant" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/morado_barra</item>
+        <item name="colorPrimaryVariant">@color/morado_barra</item>
+        <item name="colorOnPrimary">@color/fondo_blanco</item>
+        <item name="android:statusBarColor">@color/morado_barra</item>
+        <item name="android:windowBackground">@color/fondo_blanco</item>
+    </style>
+</resources>
